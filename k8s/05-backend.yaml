@@ -25,7 +25,7 @@ spec:
                 name: tasks-config
             - secretRef:
                 name: tasks-db-secret
-          # Ready = the API can reach the database -> send it traffic
+        # Ready = the API can reach the database -> send it traffic
           readinessProbe:
             httpGet:
               path: /health
